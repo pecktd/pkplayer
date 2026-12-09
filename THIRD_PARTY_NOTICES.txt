@@ -1,0 +1,57 @@
+PK Player - third-party software
+================================
+
+PK Player's own source code is released under the MIT License (see LICENSE).
+The standalone build (dist\pkplayer) also ships the components below. Each one is
+covered by its own licence; the full texts are in the "licenses" folder.
+
+
+Qt for Python (PySide6) and Qt 6
+--------------------------------
+Version: 6.11.1
+License: GNU Lesser General Public License v3 (licenses\Qt-PySide6-LGPL-3.0.txt,
+         which adds to the GPL v3 text in licenses\GPL-3.0.txt)
+Source code: https://download.qt.io/official_releases/QtForPython/
+             https://code.qt.io/cgit/pyside/pyside-setup.git/
+             https://download.qt.io/official_releases/qt/
+
+The Qt and PySide6 libraries are separate DLL/PYD files in _internal\PySide6 and
+can be replaced with compatible versions you build or modify yourself.
+
+
+OpenCV (opencv-python-headless)
+-------------------------------
+Version: 5.1.0.95
+License: Apache License 2.0 (licenses\opencv-Apache-2.0.txt), with bundled
+         components under their own licences (licenses\opencv-3rd-party.txt)
+Source code: https://github.com/opencv/opencv
+             https://github.com/opencv/opencv-python
+
+OpenCV ships FFmpeg as a separate library (_internal\cv2\opencv_videoio_ffmpeg*.dll)
+under the GNU Lesser General Public License v2.1 (text in licenses\opencv-3rd-party.txt).
+It can be replaced with a compatible build. Its source code and build scripts:
+             https://github.com/opencv/opencv_3rdparty (ffmpeg branches)
+             https://ffmpeg.org/download.html
+H.264 and other codecs may be covered by patents in some countries.
+
+
+NumPy
+-----
+Version: 2.4.6
+License: BSD 3-Clause, with bundled components under their own licences
+         (licenses\numpy-BSD-3-Clause.txt)
+Source code: https://github.com/numpy/numpy
+
+
+Python
+------
+Version: 3.12
+License: Python Software Foundation License (licenses\Python-PSF.txt)
+Source code: https://www.python.org/downloads/source/
+
+
+PyInstaller bootloader
+----------------------
+The pkplayer.exe launcher is built with PyInstaller. Its bootloader is GPL v2 with an
+exception that allows it to be distributed with programs under any licence.
+Source code: https://github.com/pyinstaller/pyinstaller
